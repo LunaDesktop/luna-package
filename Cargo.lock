@@ -4,20 +4,20 @@ version = 3
 
 [[package]]
 name = "libluna-i18n"
-version = "0.5.0"
-source = "git+https://github.com/LunaDesktop/libLuna.git#a69fe0dd587105f3beeed49fc7bd50531e2ec5a4"
+version = "0.5.1"
+source = "git+https://github.com/LunaDesktop/libLuna.git#5361f9247381ef96a63c8117cd870a4944f8b571"
 
 [[package]]
 name = "luna-i18n"
-version = "0.5.0"
-source = "git+https://github.com/LunaDesktop/luna-i18n.git#1c9bd9e2d31823488b4b0a86aaaef0bb4799dcf0"
+version = "0.5.1"
+source = "git+https://github.com/LunaDesktop/luna-i18n.git#5613957306cbdb9b218cdffe281c0293ad625a4f"
 dependencies = [
  "libluna-i18n",
 ]
 
 [[package]]
 name = "luna-package"
-version = "0.5.0"
+version = "0.5.1"
 dependencies = [
  "luna-i18n",
 ]
