@@ -4,8 +4,8 @@ version = 3
 
 [[package]]
 name = "libluna-i18n"
-version = "0.5.1"
-source = "git+https://github.com/LunaDesktop/libLuna.git#5361f9247381ef96a63c8117cd870a4944f8b571"
+version = "0.5.2"
+source = "git+https://github.com/LunaDesktop/libLuna.git#cd25a686b07544752d12cbd5f362897c1f38ac19"
 
 [[package]]
 name = "luna-i18n"
@@ -17,7 +17,7 @@ dependencies = [
 
 [[package]]
 name = "luna-package"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "luna-i18n",
 ]
